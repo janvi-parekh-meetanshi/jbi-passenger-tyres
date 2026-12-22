@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JBI Tyres – OTR & TBR Tyre Glossary</title>
+<meta name="description" content="A searchable glossary of truck, bus (TBR) and off-the-road (OTR) tyre terms from JBI Tyres. Covers sizes, load index, ply rating, tread patterns, TKPH, retreads, warranties, ordering terms and fitment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000000;
+  --ink:#2A2A2A;
+  --ink-2:#4A4A4A;
+  --muted:#767676;
+  --line:#E2E2E2;
+  --bg:#F6F6F6;
+  --card:#FFFFFF;
+  --red:#E2334A;
+  --red-dark:#BE2038;
+  --grey-soft:#F6F6F6;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Montserrat",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;color:var(--ink);background:var(--card);line-height:1.6;font-size:15px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+
+/* Header */
+header.hero{background:var(--card);color:var(--ink);padding:34px 0 30px;border-bottom:4px solid var(--red)}
+header.hero h1{margin:0 0 8px;font-size:30px;font-weight:800;letter-spacing:.2px;line-height:1.2}
+header.hero h1 span{color:var(--red)}
+header.hero p{margin:0;color:var(--ink-2);font-size:15px;max-width:720px}
+
+/* Toolbar */
+nav.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.05);padding:14px 0}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=search]{flex:1 1 280px;padding:11px 14px;border:2px solid var(--line);border-radius:0;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+input[type=search]:focus{outline:none;border-color:var(--black)}
+select{padding:10px 12px;border:2px solid var(--line);border-radius:0;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+select:focus{outline:none;border-color:var(--black)}
+.az{display:flex;flex-wrap:wrap;gap:4px;margin-top:12px}
+.az a{font-size:12px;font-weight:700;text-decoration:none;color:var(--black);padding:3px 7px;background:#fff;border:1px solid var(--line);border-bottom:2px solid var(--line)}
+.az a:hover{border-bottom-color:var(--red)}
+.az a.dim{opacity:.3;pointer-events:none}
+
+/* Blocks */
+section.block{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--black);padding:22px 24px;margin:26px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+section.block h2{margin:0 0 14px;font-size:20px;font-weight:800;color:var(--black);text-transform:uppercase;letter-spacing:.3px}
+.sub{margin:20px 0 0;font-size:14px;font-weight:700;color:var(--black);text-transform:uppercase;letter-spacing:.4px}
+.size{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:17px;font-weight:700;background:var(--ink);color:#fff;padding:10px 14px;display:inline-block;margin:8px 0 12px}
+table.anat{border-collapse:collapse;width:100%;font-size:14px;margin-top:4px}
+table.anat td,table.anat th{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+table.anat th{background:var(--black);color:#fff;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+table.anat td:first-child{font-weight:700;color:var(--black);white-space:nowrap}
+.legend{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* Results */
+.count{color:var(--muted);font-size:13px;font-weight:600;margin:18px 0 0;text-transform:uppercase;letter-spacing:.4px}
+.letter{font-size:26px;font-weight:800;color:var(--black);margin:30px 0 8px;padding-bottom:6px;border-bottom:3px solid var(--black);display:flex;align-items:center;gap:10px;scroll-margin-top:110px}
+.letter::before{content:"";width:12px;height:12px;background:var(--red);display:inline-block}
+.term{background:var(--card);border:1px solid var(--line);padding:14px 18px;margin:10px 0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.term h3{margin:0 0 4px;font-size:16px;font-weight:700;color:var(--black);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.term .cat{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:3px 7px;font-weight:700}
+.tag{font-size:10px;font-weight:700;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);padding:3px 7px;text-transform:uppercase;letter-spacing:.4px}
+.term p{margin:4px 0 0;font-size:14px;color:var(--ink-2)}
+.term .ex{color:var(--muted);font-size:13px;margin-top:6px;font-style:italic}
+.empty{color:var(--muted);padding:40px 0;text-align:center;font-weight:600}
+
+/* Note */
+.note{background:var(--card);color:var(--ink-2);padding:14px 18px;font-size:14px;margin:26px 0;border:1px solid var(--line);border-top:3px solid var(--red)}
+.note strong{font-weight:800;color:var(--ink)}
+
+@media (max-width:600px){
+  header.hero h1{font-size:24px}
+  section.block{padding:18px 16px}
+  table.anat th,table.anat td{padding:7px 6px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>OTR &amp; TBR <span>Tyre Glossary</span></h1>
+    <p>Plain-language meanings of truck, bus and off-the-road tyre terms for fleet managers, retail owners, garage owners and vehicle owners. Whether you buy one tyre or a full set, these are the words you will see on a tyre, a sales order or an invoice.</p>
+  </div>
+</header>
+
+<nav class="tools">
+  <div class="wrap">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search a term, e.g. load index, TKPH, retread, cupping…" aria-label="Search glossary">
+      <select id="cat" aria-label="Category">
+        <option value="">All categories</option>
+      </select>
+    </div>
+    <div class="az" id="az"></div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section class="block" id="guides">
+    <h2>Quick guides</h2>
+
+    <div class="sub">How to read a TBR (truck &amp; bus radial) size</div>
+    <div class="size">295/80 R 22.5 &nbsp;152/149 M</div>
+    <table class="anat">
+      <tr><th>Part</th><th>Meaning</th></tr>
+      <tr><td>295</td><td>Section width in millimetres (tyre width)</td></tr>
+      <tr><td>80</td><td>Aspect ratio: sidewall height is 80% of the width</td></tr>
+      <tr><td>R</td><td>Radial construction (a "-" or D means bias)</td></tr>
+      <tr><td>22.5</td><td>Rim diameter in inches (must match the wheel)</td></tr>
+      <tr><td>152/149</td><td>Load index for single fitment / for dual fitment</td></tr>
+      <tr><td>M</td><td>Speed symbol: maximum speed category (M = 130 km/h)</td></tr>
+    </table>
+
+    <div class="sub">How to read an OTR (off-the-road) size</div>
+    <div class="size">29.5 R 25 &nbsp;(tread code + TKPH or ply rating)</div>
+    <table class="anat">
+      <tr><th>Part</th><th>Meaning</th></tr>
+      <tr><td>29.5</td><td>Approximate tyre width in inches (OTR sizes are quoted in inches)</td></tr>
+      <tr><td>R</td><td>Radial construction</td></tr>
+      <tr><td>25</td><td>Rim diameter in inches</td></tr>
+      <tr><td>Tread code</td><td>E-, L- or G- series: the pattern for earthmover, loader or grader duty</td></tr>
+      <tr><td>TKPH or PR</td><td>Load-and-speed rating (TKPH, for haul trucks) or ply rating (PR)</td></tr>
+    </table>
+
+    <div class="sub">How many tyres do I order? (set quantity by axle)</div>
+    <table class="anat">
+      <tr><th>Axle type</th><th>Tyres per axle</th></tr>
+      <tr><td>Steer (front) axle</td><td>2</td></tr>
+      <tr><td>Single drive or trailer axle</td><td>2</td></tr>
+      <tr><td>Dual (twin) drive or trailer axle</td><td>4</td></tr>
+      <tr><td>Standard 2-axle truck, dual rear</td><td>6 (pack of 6)</td></tr>
+    </table>
+    <p class="legend">Add the spare tyre to the count if you want one. Confirm the axle count before ordering.</p>
+  </section>
+
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+
+  <div class="note">
+    <strong>Please verify before publishing to customers.</strong> Definitions follow common ETRTO/TRA conventions and trade usage. Load and speed tables, tread codes, legal tread limits, HSN codes and tax treatment change over time and differ by manufacturer and country. Check specific figures against JBI's product catalogue, the manufacturer's data sheet, and your accountant or the current rules for your region.
+  </div>
+</main>
+
+<script>
+const CATS=["Basics","TBR","OTR","Size & Markings","Load & Speed","Tread & Wear","Ordering & Pricing","Fitment & Service"];
+const T=[
+["Radial","Basics","FRGO","Tyre construction where the ply cords run at about 90° to the centreline, with steel belts under the tread. Gives lower rolling resistance, better fuel economy, longer tread life and better heat handling than bias tyres. Standard on modern TBR and most OTR.",""],
+["Bias (cross-ply)","Basics","FRGO","Plies laid at an angle (typically 30–40°) and crossed over each other. Stiffer sidewalls and less flex. Still used on some OTR, agricultural and older trailer applications.",""],
+["Tubeless (TL)","Basics","FRGO","The tyre seals directly against the rim, with no inner tube. Most TBR and many OTR tyres are tubeless. Marked “TL” on the sidewall.","Tube-type tyres are marked “TT” and need an inner tube and flap."],
+["Casing","Basics","FG","The structural body of the tyre (plies, belts and beads) that stays after the tread wears out. Casing condition decides whether a tyre can be retreaded.",""],
+["Ply","Basics","FG","A layer of cord fabric inside the casing. More plies means more strength. Modern tyres often reach a ply rating without that many physical plies, so see Ply Rating.",""],
+["Bead","Basics","GO","The inextensible steel wire ring on the inner edge of the tyre that locks onto the rim. Bead damage, or rust on the rim seat, is a common cause of slow leaks.",""],
+["Sidewall","Basics","O","The side of the tyre, where size, load index, speed symbol, pressure, DOT code and other markings are moulded.",""],
+["Shoulder","Basics","OG","The outer edge of the tread where it curves into the sidewall. Wear here points to under- or over-inflation or alignment faults.",""],
+["ETRTO","Basics","FG","European Tyre and Rim Technical Organisation. It publishes the standard sizes, load and speed data, and rim specifications that are widely used around the world. TRA is the US equivalent.",""],
+["Retread (recap)","Basics","FGR","A used casing with new tread rubber bonded on. Usually much cheaper than a new tyre when the casing is sound. Only casings that pass inspection (no deep cuts, bead or belt damage) can be retreaded.",""],
+["Tyre age","Basics","FO","Rubber ages even when a tyre is not used. Many fleets review tyres for replacement after about 6 years from manufacture, regardless of tread left. Follow the manufacturer's guidance.",""],
+["Advanced rubber compounds","Tread & Wear","FGO","Tread rubber formulations that use silica, specialty polymers and additives to improve grip, wear life and rolling resistance together. Usually priced higher, so judge them on cost per km.",""],
+["Comfort","Basics","O","How smooth and quiet the ride feels. Influenced by sidewall stiffness, tread pattern, noise and pressure. Often traded off against rolling resistance and tread life.",""],
+["Run on flat tyre (run-flat)","Basics","GO","A tyre with reinforced sidewalls that can keep the vehicle moving for a limited distance and speed after losing air. It needs a vehicle set up for it. Standard tyres should not be run flat.",""],
+["TBR (Truck & Bus Radial)","TBR","FRGO","Radial tyres for trucks, buses and trailers that run on public roads. Sold in steer, drive and trailer patterns.",""],
+["Steer position","TBR","FG","Tyres on the front axle. Usually a rib pattern for straight tracking and low scrub. They carry steering loads, so alignment and tread depth checks matter most here.",""],
+["Drive position","TBR","FG","Tyres on the powered axles. Usually a lug or traction pattern for grip. They carry drive torque and usually wear fastest.",""],
+["Trailer position","TBR","FG","Tyres on non-powered trailer axles. Usually a rib or rib-lug pattern. Keep axle loads and pressures matched.",""],
+["All-position tyre","TBR","FR","A pattern designed for steer, drive and trailer use. Useful for mixed fleets and rotation, but a dedicated drive tyre may give better traction on powered axles.",""],
+["Dual (twin) fitment","TBR","FGO","Two tyres on each wheel end of one axle, common on rear drive and trailer axles. Dual fitment uses the lower “dual” load index printed after the slash.","Example: 152/149 (152 single, 149 dual)."],
+["Single wide (super single)","TBR","F","One wide tyre that replaces a dual pair. Lowers weight and rolling resistance. Needs the right wheel and load rating, and the vehicle maker's approval.",""],
+["Regrooving","TBR","FG","Cutting new grooves into a worn tread to add life. Only allowed on tyres marked “REGROOVABLE” and designed for it, usually drive and trailer positions. Not usually done on steer tyres.",""],
+["OTR (Off-The-Road)","OTR","FG","Tyres for earthmoving, mining, quarry, construction, port and heavy industrial machines that do not normally run on public roads.",""],
+["Earthmover (E-) tread","OTR","FG","Tread codes for dumpers, haul trucks, dozers and graders. E-1 and E-2 are shallower patterns for haul roads and smoother ground. E-3 is a deeper lug for mixed or rocky work. E-4 is the deepest, for rock and high cut risk.","Pattern names vary by manufacturer. Always match the code to the duty cycle."],
+["Loader (L-) tread","OTR","FG","Tread codes for wheel loaders. L-2 is a general traction pattern. L-3 is for general-purpose work. L-4 and L-5 are deeper patterns for rock and abrasive duty.",""],
+["Grader (G-) tread","OTR","FG","Tread codes for motor graders. These patterns are smoother, for steering stability and finish work.",""],
+["TKPH (tonne-kilometre per hour)","OTR","FG","A load-and-speed rating for OTR tyres, used mainly in mining. It is the load in tonnes multiplied by the speed in km/h that the tyre can sustain. Compare the TKPH rating with the machine's real duty cycle, especially haul-road speed and gradient.",""],
+["Cut, chip and gouge","OTR","FG","Damage from sharp rock. A cut reaches the casing and can end retreadability. Chips and gouges remove rubber and should be inspected and repaired promptly.",""],
+["Inflation cage","OTR","FG","A steel cage used when inflating or servicing OTR rim assemblies. It contains the rim if the lock ring or bead fails. Never inflate a loose OTR tyre without one.",""],
+["Section width","Size & Markings","OG","The width of the tyre cross-section in millimetres (for TBR).","295 in 295/80R22.5."],
+["Aspect ratio (profile)","Size & Markings","OG","The sidewall height as a percentage of the section width.","80 in 295/80R22.5 means the sidewall is 80% of 295 mm."],
+["Rim diameter","Size & Markings","OG","The diameter of the rim seat in inches. It must match the wheel exactly.","22.5 for TBR; 25 or 29 and up for OTR."],
+["Construction letter (R, D or -)","Size & Markings","G","R means radial. A dash or D means bias construction.","10.00-20 is a bias size."],
+["TL / TT marking","Size & Markings","OG","TL means tubeless. TT means tube type, which needs an inner tube and flap.",""],
+["DOT code (date code)","Size & Markings","FGO","The US DOT code moulded on the sidewall. The last four digits give the week and year of manufacture.","“2426” means week 24 of 2026. Use it to check tyre age."],
+["Load index (LI)","Load & Speed","GO","A number code for the maximum load one tyre can carry at its maximum pressure. The dual load index is printed after the slash.","152 is roughly 4,500 kg per tyre for single fitment."],
+["Ply rating (PR)","Load & Speed","FGO","A load-capacity rating that replaces the old count of physical plies. Often used for bias and OTR tyres, and still common for TBR.",""],
+["Load range (G, H, J, L)","Load & Speed","FG","An ETRTO letter for load capacity at a given pressure. Commonly G ≈ 14PR, H ≈ 16PR, J ≈ 18PR and L ≈ 20PR.","Confirm against the manufacturer's table."],
+["Speed symbol","Load & Speed","OG","A letter for the maximum speed category the tyre is rated for.","K = 110, L = 120, M = 130, N = 140 km/h."],
+["Max load and max pressure","Load & Speed","FGO","Printed on the sidewall. Never exceed them. Load capacity falls if the pressure drops.",""],
+["Overload","Load & Speed","FGO","Running a tyre above its load index. It shortens tyre life, causes heat build-up and can cause a blowout. It can also void the warranty.",""],
+["Reinforced (RF / XL)","Load & Speed","O","Extra-load construction used on cars and light vehicles. Higher load rating than standard tyres of the same size.",""],
+["LT (light truck)","Load & Speed","O","A tyre built for light trucks, pickups and vans. Stronger than a car tyre, but not a TBR.",""],
+["Tread","Tread & Wear","OG","The rubber that contacts the road. Its depth is measured in millimetres from the top of the tread to the bottom of the groove.",""],
+["Groove","Tread & Wear","O","The channel between tread ribs or blocks. Grooves drain water and help cool the tyre. Groove depth is what the legal limit measures.",""],
+["Tread wear indicator (TWI)","Tread & Wear","OFG","Small raised bars moulded into the grooves. When the tread is level with the bars, the tyre is at its wear limit. The legal minimum in many countries is commonly 1.6 mm. Confirm local rules.",""],
+["Tread depth gauge","Tread & Wear","FGO","A tool that measures remaining tread. Check at several points across the tread and on each shoulder, not just one spot.",""],
+["Compound","Tread & Wear","FG","The rubber formulation. Harder compounds last longer. Softer compounds grip better and resist cuts differently. Compound choice is a trade-off.",""],
+["Rib pattern","Tread & Wear","FG","A tread with continuous ribs. Low rolling resistance and good straight-line tracking. Usually steer and trailer positions.",""],
+["Block (lug) pattern","Tread & Wear","FG","A tread made of separate blocks. Better traction on drive axles and rough ground, but generates more heat and rolling resistance.",""],
+["Cupping","Tread & Wear","FG","Scalloped, uneven wear around the tread. Usually caused by worn shock absorbers, unbalance, or a loose suspension part.",""],
+["Feathering","Tread & Wear","G","Ribs worn sharp on one edge and smoother on the other. A common sign of toe misalignment on steer tyres.",""],
+["Heel-and-toe wear","Tread & Wear","FG","Blocks worn more on one edge than the other. Usually drive axles, due to torque, dragging brakes or misalignment.",""],
+["Repairable zone (crown area)","Tread & Wear","GF","Punctures are repaired only in the central tread area (the crown), following industry repair guidelines. Repairs in the shoulder or sidewall are not allowed.",""],
+["Wet grip","Tread & Wear","OFG","How well a tyre holds the road on wet surfaces, mainly during braking and cornering. Depends on compound, tread pattern and groove depth. Worn tread reduces wet grip sharply.",""],
+["Dry grip","Tread & Wear","OFG","How well a tyre holds the road on dry surfaces. Depends on compound, tread design and contact patch. Usually strongest when the tyre is new.",""],
+["Aquaplaning resistance","Tread & Wear","OFG","A tyre's ability to clear water from under the contact patch and keep its grip on standing water. Depends on tread depth, groove design and width. Worn tread greatly increases the risk.",""],
+["Rolling resistance","Tread & Wear","FGO","The energy lost as a tyre rolls. Lower rolling resistance means better fuel economy and less heat, but it can trade off against wet grip and tread life. Fleet buyers often weigh it heavily on long-haul routes.",""],
+["MRP (maximum retail price)","Ordering & Pricing","OR","The list price for end customers. It usually includes tax. Check the invoice for the final amount.",""],
+["Trade (dealer) price","Ordering & Pricing","RG","The price for registered retailers and garages. It depends on volume, credit and any scheme in place.",""],
+["Matched set","Ordering & Pricing","FGO","All tyres on one axle (and ideally on the whole vehicle) should be the same brand, size, load index, pattern and close in tread depth. Mixed sets cause uneven load and handling problems.",""],
+["Tyre Sales Order (TSO)","Ordering & Pricing","ORG","The order document listing sizes, brand, quantity, price, fitment and delivery. Check size, load index and speed symbol, pattern, quantity, price including tax, and the delivery date.",""],
+["Proforma invoice","Ordering & Pricing","FO","An advance quote or bill issued before dispatch. It is not a tax invoice and does not give tax credit.",""],
+["GST tax invoice","Ordering & Pricing","FGR","A legal invoice showing the supplier's GST number, HSN code and tax. Registered fleets and garages need it to claim input tax credit. Ask for it on every order.",""],
+["HSN code","Ordering & Pricing","FR","A product classification code used for GST. 4011 covers new pneumatic tyres. 4012 covers retreaded or used tyres.","Confirm the rate and code with your accountant."],
+["Credit terms","Ordering & Pricing","RF","The number of days allowed to pay after an invoice, for approved accounts. Usually linked to a credit limit and security.",""],
+["Ex-stock / lead time","Ordering & Pricing","FRGO","Ex-stock means the tyre is available now. Lead time is the number of days until dispatch when a size is not in stock.",""],
+["Dispatch documents (challan, e-way bill)","Ordering & Pricing","FR","Papers that travel with the goods. An e-way bill is generally needed for goods movement above the prescribed value in India. Check current rules.",""],
+["Casing credit (core credit)","Ordering & Pricing","FG","A credit given for old casings returned to a retreader or dealer, usually against a new or retread purchase. Good-condition casings earn more credit.",""],
+["Cost per km / cost per hour","Ordering & Pricing","F","Total tyre cost (purchase, fitting, repairs and retreads) divided by distance (km) or machine hours (OTR). Compare tyres on this, not just the purchase price.",""],
+["Warranty (pro-rata)","Ordering & Pricing","FGO","Cover against manufacturing defects. Under the pro-rata system, the compensation reduces as the tread wears. Read the terms for the tread-used calculation and time limits.",""],
+["Road hazard warranty","Ordering & Pricing","O","Cover for specific road damage such as cuts or punctures, for a set period and under stated conditions.",""],
+["Warranty claim","Ordering & Pricing","FG","A claim needs the original invoice or TSO, photos of the damage, tread depth and pressure records, and an inspection by the dealer.",""],
+["Cold inflation pressure","Fitment & Service","OFG","The pressure set when tyres are cold, as specified by the vehicle maker for the load. Check weekly and before long trips. Under-inflation causes shoulder wear and heat. Over-inflation causes centre wear.","Cold means the vehicle has been parked for several hours or driven only a short distance."],
+["Air pressure","Fitment & Service","FGO","The inflation pressure of the tyre, set to the vehicle maker's specification for the load. It affects load capacity, wear pattern, fuel economy and safety. Check it when the tyre is cold.",""],
+["Rotation","Fitment & Service","FGO","Moving tyres between positions at set intervals to even out wear. Rotation rules depend on the tyre type, so ask the supplier before moving steer tyres to drive positions.",""],
+["Balancing (static and dynamic)","Fitment & Service","FGO","Equalising weight around the wheel so it does not vibrate. Dynamic balancing matters most at higher speeds.",""],
+["Wheel alignment","Fitment & Service","FG","Setting the toe, camber and caster angles. Poor alignment causes feathering and scrub wear on steer tyres.",""],
+["Wheel nut torque","Fitment & Service","FG","Tightening wheel nuts to the vehicle maker's specification. Check after the first 50–100 km and on the normal service schedule. Loose or over-tightened nuts damage studs and can lead to wheel loss.",""],
+["Hub-piloted / stud-piloted","Fitment & Service","G","Two ways truck wheels centre on the vehicle. Hub-piloted wheels centre on the hub. Stud-piloted wheels centre on the studs. Fit the wheel type the vehicle is built for.",""],
+["Mounting and demounting","Fitment & Service","G","Fitting a tyre to, or removing it from, the rim. TBR and OTR jobs need the correct tools, lubricant and trained staff. Never mix rim and tyre sizes.",""],
+["TPMS (tyre pressure monitoring system)","Fitment & Service","FO","Sensors that warn the driver when pressure is low. Useful, but it does not replace a manual pressure check.",""],
+["Sidewall bulge","Fitment & Service","FGO","A bubble or bulge on the sidewall means internal damage. Remove the tyre from service immediately.",""]
+];
+
+const AUD={F:"Fleet manager",R:"Retail owner",G:"Garage owner",O:"Vehicle owner"};
+const catSel=document.getElementById('cat');
+CATS.forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;catSel.appendChild(o)});
+const q=document.getElementById('q');
+
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+function render(){
+  const term=q.value.trim().toLowerCase();
+  const c=catSel.value;
+  const rows=T.filter(r=>{
+    if(c && r[1]!==c) return false;
+    if(term && !(r[0]+' '+r[3]+' '+r[4]+' '+r[1]).toLowerCase().includes(term)) return false;
+    return true;
+  }).sort((a,b)=>a[0].localeCompare(b[0]));
+
+  document.getElementById('count').textContent=rows.length+' of '+T.length+' terms shown';
+  const list=document.getElementById('list');
+  if(!rows.length){
+    list.innerHTML='<div class="empty">No terms match. Try a different word or clear the filters.</div>';
+  } else {
+    let html='',cur='';
+    rows.forEach(r=>{
+      const L=r[0][0].toUpperCase();
+      if(L!==cur){cur=L;html+=`<div class="letter" id="L-${L}">${L}</div>`}
+      const tags=[...r[2]].map(a=>`<span class="tag t-${a}">${AUD[a]}</span>`).join(' ');
+      html+=`<article class="term"><h3>${esc(r[0])} <span class="cat">${esc(r[1])}</span></h3>
+        <p>${esc(r[3])}</p>${r[4]?`<p class="ex">${esc(r[4])}</p>`:''}
+        <div class="legend">${tags}</div></article>`;
+    });
+    list.innerHTML=html;
+  }
+  const shown=new Set(rows.map(r=>r[0][0].toUpperCase()));
+  document.getElementById('az').innerHTML=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>
+    `<a href="#L-${l}" class="${shown.has(l)?'':'dim'}">${l}</a>`).join('');
+}
+
+q.addEventListener('input',render);
+catSel.addEventListener('change',render);
+render();
+</script>
+</body>
+</html>
